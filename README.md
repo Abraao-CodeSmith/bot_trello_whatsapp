@@ -89,7 +89,7 @@ NODE_ENV=development
 5. Execute o script auxiliar para obter o refresh token:
 
 ```bash
-node get-refresh-token.js
+node scripts/get-refresh-token.js
 ```
 
 6. Siga as instruções no terminal para autorizar e copie o `refresh_token`
@@ -147,7 +147,7 @@ GRUPOS_CONFIG={"120363423653055791@g.us":{"nomeIdentificador":"PEDIDOS ANDRESSA"
 
 ```bash
 # Execute o script auxiliar
-node listaGrupos.js
+node scripts/listar-grupos.js
 
 # Escaneie o QR code e aguarde
 # O script listará todos os grupos com seus IDs

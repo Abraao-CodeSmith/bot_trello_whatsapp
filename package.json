@@ -3,7 +3,9 @@
     "start": "node src/app.js",
     "test": "jest",
     "test:unit": "jest --testPathPattern=tests/unit",
-    "test:property": "jest --testPathPattern=tests/property"
+    "test:property": "jest --testPathPattern=tests/property",
+    "listar-grupos": "node scripts/listar-grupos.js",
+    "get-refresh-token": "node scripts/get-refresh-token.js"
   },
   "devDependencies": {
     "dotenv": "^16.4.5",

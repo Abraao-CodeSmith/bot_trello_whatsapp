@@ -86,3 +86,4 @@ ngrok.yml
 # Descomente se necessário:
 # config/local.js
 # secrets/
+MIGRATION.md
