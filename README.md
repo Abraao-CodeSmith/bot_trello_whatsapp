@@ -23,7 +23,7 @@ Bot automatizado que integra grupos do WhatsApp com quadros do Trello, criando c
 
 ```bash
 # Clone o repositório
-git clone <url-do-repositorio>
+git clone https://github.com/Abraao-CodeSmith/bot_trello_whatsapp.git
 cd <nome-do-projeto>
 
 # Instale as dependências
